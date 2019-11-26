@@ -1,2 +1,2 @@
 # Manual for Numpy, Scipy, and Matplotlib 
-## For those with limited programming experience
+This manual was created as a final project for CMPT 399 (Numerical Methods). It is intended for general scientists who have a mathematical background but may have little to no programming experience. Please use the table of contents on the right to navigate the wiki.
